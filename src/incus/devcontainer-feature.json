@@ -1,0 +1,47 @@
+{
+    "id": "incus",
+    "version": "1.0.0",
+    "name": "Incus",
+    "description": "Installs Incus from the Zabbly package repository and starts the Incus daemon in a privileged dev container, enabling system containers (and optional VMs) with persistent volume storage.",
+    "documentationURL": "https://github.com/minato-ryan/devcontainer-features/tree/main/src/incus",
+    "options": {
+        "channel": {
+            "type": "string",
+            "enum": [
+                "stable",
+                "lts-7.0",
+                "lts-6.0"
+            ],
+            "default": "stable",
+            "description": "Zabbly release channel to install Incus from: 'stable' (current feature release) or a long-term support series ('lts-7.0', 'lts-6.0'). Older host kernels may require 'lts-6.0'."
+        },
+        "vm": {
+            "type": "boolean",
+            "default": false,
+            "description": "Install the 'incus' package with bundled QEMU for virtual machine support instead of 'incus-base' (containers only). Virtual machines require /dev/kvm from the host."
+        },
+        "initialize": {
+            "type": "string",
+            "enum": [
+                "minimal",
+                "none"
+            ],
+            "default": "minimal",
+            "description": "Initialization strategy when no storage pool or managed network exists: 'minimal' runs 'incus admin init --minimal'; 'none' leaves initialization to the user (e.g. via preseed)."
+        }
+    },
+    "privileged": true,
+    "init": true,
+    "mounts": [
+        {
+            "source": "incus-data-${devcontainerId}",
+            "target": "/var/lib/incus",
+            "type": "volume"
+        }
+    ],
+    "entrypoint": "/usr/local/share/incus-feature/start.sh",
+    "postStartCommand": "/usr/local/share/incus-feature/check.sh",
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "lts_channel": {
+        "image": "mcr.microsoft.com/devcontainers/base:debian",
+        "features": {
+            "incus": {
+                "channel": "lts-6.0"
+            }
+        }
+    },
+    "vm_enabled": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "incus": {
+                "vm": true
+            }
+        }
+    },
+    "initialize_none": {
+        "image": "ubuntu:24.04",
+        "features": {
+            "incus": {
+                "initialize": "none"
+            }
+        }
+    },
+    "restart_idempotency": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "incus": {}
+        }
+    }
+}
