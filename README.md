@@ -13,7 +13,7 @@
 <p>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml/badge.svg" alt="Test Features" /></a>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml/badge.svg" alt="Validate Metadata" /></a>
-  <img src="https://img.shields.io/badge/Features-11-0EA5E9?style=flat-square" alt="Features: 11" />
+  <img src="https://img.shields.io/badge/Features-12-0EA5E9?style=flat-square" alt="Features: 12" />
   <img src="https://img.shields.io/badge/Registry-GHCR-6366F1?style=flat-square&amp;logo=github" alt="Registry: GHCR" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License: MIT" /></a>
 </p>
@@ -79,6 +79,11 @@
       <td><a href="src/hf-cli/README.md"><strong>hf-cli</strong></a><br /><sub>AI / Hub</sub></td>
       <td>Hugging Face CLI（<code>hf</code>）のインストール<br /><sub>オプション: <code>version</code></sub></td>
       <td><code>ghcr.io/minato-ryan/devcontainer-features/hf-cli:1</code></td>
+    </tr>
+    <tr>
+      <td><a href="src/incus/README.md"><strong>incus</strong></a><br /><sub>Containers / VMs</sub></td>
+      <td>Zabbly リポジトリから Incus を導入し、永続ボリューム付きでシステムコンテナ・VM 用デーモンを自動起動<br /><sub>オプション: <code>channel</code>, <code>vm</code>, <code>initialize</code> ・ ボリューム: <code>/var/lib/incus</code></sub></td>
+      <td><code>ghcr.io/minato-ryan/devcontainer-features/incus:1</code></td>
     </tr>
     <tr>
       <td><a href="src/nvidia-container/README.md"><strong>nvidia-container</strong></a><br /><sub>GPU / Docker</sub></td>
