@@ -13,7 +13,7 @@
 <p>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml/badge.svg" alt="Test Features" /></a>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml/badge.svg" alt="Validate Metadata" /></a>
-  <img src="https://img.shields.io/badge/Features-12-0EA5E9?style=flat-square" alt="Features: 12" />
+  <img src="https://img.shields.io/badge/Features-13-0EA5E9?style=flat-square" alt="Features: 13" />
   <img src="https://img.shields.io/badge/Registry-GHCR-6366F1?style=flat-square&amp;logo=github" alt="Registry: GHCR" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License: MIT" /></a>
 </p>
@@ -87,6 +87,11 @@
       <td><a href="src/incus/README.md"><strong>incus</strong></a><br /><sub>Containers / VMs</sub></td>
       <td>Installs Incus from the Zabbly repository and runs its daemon for system containers and VMs with persistent storage<br /><sub>Options: <code>channel</code>, <code>vm</code>, <code>initialize</code> ・ Volume: <code>/var/lib/incus</code></sub></td>
       <td><code>ghcr.io/minato-ryan/devcontainer-features/incus:1</code></td>
+    </tr>
+    <tr>
+      <td><a href="src/k3d/README.md"><strong>k3d</strong></a><br /><sub>Kubernetes</sub></td>
+      <td>Installs checksum-verified <code>k3d</code> CLI and shell completions with DinD and <code>kubectl</code> / <code>helm</code> dependencies<br /><sub>Options: <code>version</code> ・ Depends on: <code>docker-in-docker</code>, <code>kubectl-helm-minikube</code></sub></td>
+      <td><code>ghcr.io/minato-ryan/devcontainer-features/k3d:1</code></td>
     </tr>
     <tr>
       <td><a href="src/nvidia-container/README.md"><strong>nvidia-container</strong></a><br /><sub>GPU / Docker</sub></td>

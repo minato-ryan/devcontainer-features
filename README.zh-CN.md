@@ -13,7 +13,7 @@
 <p>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/test.yaml/badge.svg" alt="Test Features" /></a>
   <a href="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml"><img src="https://github.com/minato-ryan/devcontainer-features/actions/workflows/validate.yml/badge.svg" alt="Validate Metadata" /></a>
-  <img src="https://img.shields.io/badge/Features-12-0EA5E9?style=flat-square" alt="Features: 12" />
+  <img src="https://img.shields.io/badge/Features-13-0EA5E9?style=flat-square" alt="Features: 13" />
   <img src="https://img.shields.io/badge/Registry-GHCR-6366F1?style=flat-square&amp;logo=github" alt="Registry: GHCR" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License: MIT" /></a>
 </p>
@@ -87,6 +87,11 @@
       <td><a href="src/incus/README.md"><strong>incus</strong></a><br /><sub>Containers / VMs</sub></td>
       <td>从 Zabbly 仓库安装 Incus 并自动启动系统容器与虚拟机守护进程（含持久化卷）<br /><sub>选项: <code>channel</code>, <code>vm</code>, <code>initialize</code> ・ 卷: <code>/var/lib/incus</code></sub></td>
       <td><code>ghcr.io/minato-ryan/devcontainer-features/incus:1</code></td>
+    </tr>
+    <tr>
+      <td><a href="src/k3d/README.md"><strong>k3d</strong></a><br /><sub>Kubernetes</sub></td>
+      <td>从经校验和验证的官方发布包安装 <code>k3d</code> CLI 与 Shell 自动补全（含 DinD、<code>kubectl</code> / <code>helm</code> 依赖）<br /><sub>选项: <code>version</code> ・ 依赖: <code>docker-in-docker</code>, <code>kubectl-helm-minikube</code></sub></td>
+      <td><code>ghcr.io/minato-ryan/devcontainer-features/k3d:1</code></td>
     </tr>
     <tr>
       <td><a href="src/nvidia-container/README.md"><strong>nvidia-container</strong></a><br /><sub>GPU / Docker</sub></td>

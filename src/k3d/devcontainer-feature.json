@@ -1,0 +1,32 @@
+{
+    "id": "k3d",
+    "version": "1.0.0",
+    "name": "k3d",
+    "description": "Installs the checksum-verified k3d CLI and shell completions, with Docker-in-Docker and kubectl/Helm dependencies for running local k3s Kubernetes clusters.",
+    "documentationURL": "https://github.com/minato-ryan/devcontainer-features/tree/main/src/k3d",
+    "options": {
+        "version": {
+            "type": "string",
+            "proposals": [
+                "latest",
+                "5.9.0",
+                "5.8.3"
+            ],
+            "default": "latest",
+            "description": "Select or enter a k3d version (e.g. 'latest' or '5.9.0'; 5.5.0 or later)."
+        }
+    },
+    "dependsOn": {
+        "ghcr.io/devcontainers/features/docker-in-docker:4": {
+            "moby": false
+        },
+        "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+            "minikube": "none"
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils",
+        "ghcr.io/devcontainers/features/docker-in-docker",
+        "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+    ]
+}
